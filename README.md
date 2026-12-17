@@ -8,6 +8,7 @@ Each day gets its own folder with one notebook that goes step by step: by hand f
 | Day | Date | Topic | Main thing I learned |
 |---|---|---|---|
 | 01 | 16 Dec 2026 | [Backpropagation](day01-backprop/backprop.ipynb) | gradients have to be added up (`+=`) when a value is used more than once, which is also why you zero them every step |
+| 02 | 17 Dec 2026 | [makemore part 1: bigram names](day02-makemore/makemore_bigram.ipynb) | counting bigrams and training a one-layer net give the exact same model, and smoothing the counts is the same idea as regularizing the weights |
 
 ## Running it
 
