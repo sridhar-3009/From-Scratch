@@ -1,0 +1,22 @@
+# From Scratch
+
+One topic a day, built from scratch so I actually understand it instead of just calling a library.
+Each day gets its own folder with one notebook that goes step by step: by hand first, then code, then checking it against numpy / PyTorch.
+
+## Log
+
+| Day | Date | Topic | Main thing I learned |
+|---|---|---|---|
+| 01 | 16 Dec 2026 | [Backpropagation](day01-backprop/backprop.ipynb) | gradients have to be added up (`+=`) when a value is used more than once, which is also why you zero them every step |
+
+## Running it
+
+```bash
+cd "From Scratch"
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Then open a notebook in VS Code (or `jupyter notebook`) and pick the **Python (From Scratch)** kernel.
+Everything is small and runs in a few seconds.
