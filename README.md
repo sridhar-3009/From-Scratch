@@ -9,6 +9,7 @@ Each day gets its own folder with one notebook that goes step by step: by hand f
 |---|---|---|---|
 | 01 | 16 Dec 2026 | [Backpropagation](day01-backprop/backprop.ipynb) | gradients have to be added up (`+=`) when a value is used more than once, which is also why you zero them every step |
 | 02 | 17 Dec 2026 | [makemore part 1: bigram names](day02-makemore/makemore_bigram.ipynb) | counting bigrams and training a one-layer net give the exact same model, and smoothing the counts is the same idea as regularizing the weights |
+| 03 | 18 Dec 2026 | [makemore part 2: MLP](day03-mlp/mlp.ipynb) | letter embeddings let similar contexts share what they learn (the vowels clustered on their own), and the dev set caught overfitting that train loss hid |
 
 ## Running it
 
